@@ -26,7 +26,7 @@ website:
       - section: "Циклы"
         contents:
           - units/unit1.qmd
-          # - units/unit2.qmd
+          - units/unit2.qmd
       - href: about.qmd
         text: Формат, правила и договоренности
       # - href: license.qmd

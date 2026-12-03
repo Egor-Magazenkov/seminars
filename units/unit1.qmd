@@ -15,7 +15,7 @@ subtitle: "Цикл начнется с 12 ноября"
 #| output: "asis"
 
 from topics_parser import csv_to_html
-csv_to_html("./topics/unit1_ActionModels.csv")
+print(csv_to_html("./topics/unit1_ActionModels.csv"))
 ```
 
 
