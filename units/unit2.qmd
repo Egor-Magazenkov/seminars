@@ -19,7 +19,7 @@ subtitle: "Цикл начнется с 09 декабря"
 #| output: asis
 
 from topics_parser import csv_to_html
-print(csv_to_html("./topics/unit2_Geometry.csv"))
+csv_to_html("./topics/unit2_Geometry.csv")
 ```
 
 
